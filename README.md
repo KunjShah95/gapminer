@@ -791,3 +791,11 @@ This project is proprietary software. All rights reserved.
 - Documentation: <https://docs.gapminer.ai>
 - Issues: <https://github.com/gapminer/issues>
 - Email: <support@gapminer.ai>
+
+---
+
+## Case study
+
+The full write-up of GAP Miner (problem, architecture, trade-offs and results) lives at **[kunjshah.in/projects/gap-miner](https://kunjshah.in/projects/gap-miner)**.
+
+Built by [Kunj Shah](https://kunjshah.in), AI engineer.
