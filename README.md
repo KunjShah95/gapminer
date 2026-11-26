@@ -799,3 +799,8 @@ This project is proprietary software. All rights reserved.
 The full write-up of GAP Miner (problem, architecture, trade-offs and results) lives at **[kunjshah.in/projects/gap-miner](https://kunjshah.in/projects/gap-miner)**.
 
 Built by [Kunj Shah](https://kunjshah.in), AI engineer.
+
+---
+Built by [Kunj Shah](https://kunjshah.in), AI engineer in Ahmedabad.
+[See the shipped-project portfolio and 138+ merged PRs (67 public)](https://kunjshah.in/proof-of-work).
+Available for [fixed-scope AI agent projects](https://kunjshah.in/hire-ai-agent-developer).
